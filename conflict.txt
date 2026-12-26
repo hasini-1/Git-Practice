@@ -1,1 +1,1 @@
-Git is easy to understand
+"Git helps developers collaborate"
